@@ -1,9 +1,15 @@
+"""Simple greeting functions."""
+
+
 def hello():
+    """Print a greeting."""
     print("hi")
 
 
 def bye():
+    """Print a farewell."""
     print("bye")
 
 
-print(hello())
+if __name__ == "__main__":
+    hello()
